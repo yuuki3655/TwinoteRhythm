@@ -1,0 +1,4 @@
+pyboy
+pytest
+pytest-xdist
+pillow

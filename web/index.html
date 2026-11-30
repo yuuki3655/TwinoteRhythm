@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-rom="{{rom}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  {{banner}}
+  <div id="stage">
+    <canvas id="screen" width="160" height="144"></canvas>
+    <button id="overlay" type="button">Click to play</button>
+  </div>
+
+  <div id="touch" aria-hidden="true">
+    <div id="dpad">
+      <i data-key="up"></i><i data-key="left"></i><i data-key="right"></i><i data-key="down"></i>
+    </div>
+    <div id="buttons">
+      <b data-key="select">Select</b><b data-key="start">Start</b>
+      <b data-key="B">B</b><b data-key="A">A</b>
+    </div>
+  </div>
+
+  <section id="info">
+    <h1>{{heading}} <span lang="ja">{{subtitle}}</span></h1>
+    <p>Notes scroll down to the line. Press the key when a note reaches it, and
+    hold it for a long note. There is no pause button: stop playing for a moment
+    and the game pauses by itself.</p>
+    <table>
+      <tr><th></th><th>D-pad</th><th>Select</th><th>Start</th><th>B</th><th>A</th></tr>
+      <tr><th>Two hands</th><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></td><td><kbd>J</kbd></td><td><kbd>K</kbd></td><td><kbd>L</kbd></td><td><kbd>;</kbd></td></tr>
+      <tr><th>Arrows</th><td><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd></td><td><kbd>Z</kbd></td><td><kbd>X</kbd></td><td><kbd>C</kbd></td><td><kbd>V</kbd></td></tr>
+      <tr><th>Gamepad</th><td>D-pad</td><td>left</td><td>top</td><td>bottom</td><td>right</td></tr>
+    </table>
+    <p>In the menus, A is OK and B goes back. The keys go by their place on a US
+    keyboard. Your results are saved in this browser.</p>
+    <p>If the notes feel early or late, choose OPTIONS on the title screen and
+    calibrate the offset. Wireless headphones add a delay that can't be removed
+    from the sounds you play. <span id="latency"></span></p>
+    {{download}}
+    <p><label>Volume <input id="volume" type="range" min="0" max="1" step="0.01"></label></p>
+    <p class="small">{{notice}} Runs in
+    <a href="https://github.com/binji/binjgb">binjgb</a> by Ben Smith
+    (<a href="binjgb-LICENSE.txt">MIT license</a>).</p>
+  </section>
+</main>
+<script src="player.js"></script>
+</body>
+</html>

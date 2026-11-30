@@ -1,0 +1,23 @@
+# The engine's web player, published at each release. See web-player.yml.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  web-player:
+    uses: ./.github/workflows/web-player.yml
+    with:
+      repository: yuuki3655/TwinoteRhythm
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

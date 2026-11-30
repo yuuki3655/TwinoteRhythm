@@ -1,0 +1,8 @@
+# The core page: what web/index.html's {{...}} become. An expansion has its own
+# web/page.toml (docs/web-player.md).
+title = "Twinote Rhythm (ツイノートリズム)"
+heading = "Twinote Rhythm"
+subtitle = "ツイノートリズム"
+description = "A rhythm game for the Game Boy Color where you play the melody yourself. Play it in your browser."
+download = true
+notice = 'Apache License 2.0 (<a href="LICENSE.txt">license</a>).'
