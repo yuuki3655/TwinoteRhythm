@@ -6,6 +6,8 @@ Select, Start, B and A. The Game Boy plays the bass and the drums; the tune is
 yours. Every note you hit plays its sound, and every note you miss leaves a
 hole in the melody.
 
+**[Play it in your browser](https://yuuki3655.github.io/TwinoteRhythm/)**
+
 | Title | Play | A song's own scene |
 |-------|------|------------|
 | ![Title screen](docs/screens/title.png) | ![Play screen (Neon Drive)](docs/screens/play.png) | ![Custom scene (Sakura Ranbu)](docs/screens/scene-custom.png) |

@@ -2,7 +2,7 @@
 
 `web/` is a page that runs the game in a browser, in
 [binjgb](../web/vendor/binjgb/README.md), a Game Boy emulator compiled to
-WebAssembly.
+WebAssembly. The core game's is <https://yuuki3655.github.io/TwinoteRhythm/>.
 
 ```sh
 make web       # build/web: the page, the emulator and the core ROM
